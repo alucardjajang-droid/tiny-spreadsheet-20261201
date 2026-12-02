@@ -1,3 +1,4 @@
+// Excel epoch 1899-12-30
 import{mkdirSync as a,readdirSync as b,readFileSync as c,writeFileSync as d}from'node:fs';
 const{MAKEFUN_INPUT_DIR:I='/input',MAKEFUN_OUTPUT_DIR:O='/output'}=process.env;
 const R=/^[+-]?(\d*\.?\d+)(e[+-]?\d+)?%?$/i;
